@@ -1,0 +1,1108 @@
+{
+ "team": 1,
+ "day": 2,
+ "tag": "final",
+ "note": "sram+simd, hop=5, EMA smoothing, wake debounce",
+ "source": "board",
+ "valid": true,
+ "problems": [],
+ "hub_problems": [],
+ "created": "2026-12-17T23:06:44",
+ "kit": "2026-12-02",
+ "scene": {
+  "file": "scene_01_day2.npz",
+  "sha256_12": "3c0c72680f3a"
+ },
+ "info": {
+  "word_model": "qat8",
+  "word_type": "int8",
+  "word_bits": 8,
+  "word_bytes": 43416,
+  "word_place": "sram",
+  "word_kernel": "simd",
+  "gesture_model": "qat8",
+  "gesture_type": "int8",
+  "gesture_bits": 8,
+  "gesture_bytes": 41048,
+  "gesture_place": "sram",
+  "gesture_kernel": "simd",
+  "espnn": "yes",
+  "cpu_mhz": 240,
+  "sram_free": 206828,
+  "sram_largest": 147444,
+  "psram_size": 8388608,
+  "psram_free": 8081960,
+  "word_hop": 5,
+  "word_thr": "0.850",
+  "word_need": 3,
+  "word_cool": "1.50",
+  "gest_hop": 5,
+  "gest_thr": "0.600",
+  "gest_need": 3,
+  "gest_cool": "2.50",
+  "awake": "6.00"
+ },
+ "settings": "SETTINGS word_hop=5 word_thr=0.850 word_need=3 word_cool=1.50 gest_hop=5 gest_thr=0.600 gest_need=3 gest_cool=2.50 awake=6.00",
+ "speed": 1.0,
+ "seconds": 300.0,
+ "events": [
+  {
+   "t": 2.5,
+   "kind": "gesture",
+   "label": "tilt",
+   "conf": 1.0,
+   "model_us": 644,
+   "seq": 0,
+   "wall": 2.499
+  },
+  {
+   "t": 5.1,
+   "kind": "gesture",
+   "label": "circle",
+   "conf": 0.995,
+   "model_us": 644,
+   "seq": 1,
+   "wall": 5.094
+  },
+  {
+   "t": 10.7,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 1.0,
+   "model_us": 645,
+   "seq": 2,
+   "wall": 10.696
+  },
+  {
+   "t": 13.3,
+   "kind": "gesture",
+   "label": "circle",
+   "conf": 0.748,
+   "model_us": 640,
+   "seq": 3,
+   "wall": 13.297
+  },
+  {
+   "t": 15.8,
+   "kind": "gesture",
+   "label": "shake",
+   "conf": 0.942,
+   "model_us": 647,
+   "seq": 4,
+   "wall": 15.795
+  },
+  {
+   "t": 23.2,
+   "kind": "gesture",
+   "label": "knock",
+   "conf": 0.45,
+   "model_us": 644,
+   "seq": 5,
+   "wall": 23.194
+  },
+  {
+   "t": 27.5,
+   "kind": "gesture",
+   "label": "shake",
+   "conf": 1.0,
+   "model_us": 640,
+   "seq": 6,
+   "wall": 27.495
+  },
+  {
+   "t": 41.69,
+   "kind": "word",
+   "label": "off",
+   "conf": 1.0,
+   "model_us": 692,
+   "seq": 7,
+   "wall": 41.698
+  },
+  {
+   "t": 49.9,
+   "kind": "gesture",
+   "label": "circle",
+   "conf": 0.951,
+   "model_us": 647,
+   "seq": 8,
+   "wall": 49.895
+  },
+  {
+   "t": 52.4,
+   "kind": "gesture",
+   "label": "knock",
+   "conf": 0.788,
+   "model_us": 648,
+   "seq": 9,
+   "wall": 52.398
+  },
+  {
+   "t": 55.6,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 1.0,
+   "model_us": 642,
+   "seq": 10,
+   "wall": 55.596
+  },
+  {
+   "t": 58.59,
+   "kind": "word",
+   "label": "off",
+   "conf": 0.976,
+   "model_us": 692,
+   "seq": 11,
+   "wall": 58.595
+  },
+  {
+   "t": 76.39,
+   "kind": "word",
+   "label": "on",
+   "conf": 1.0,
+   "model_us": 691,
+   "seq": 12,
+   "wall": 76.399
+  },
+  {
+   "t": 83.5,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 0.973,
+   "model_us": 647,
+   "seq": 13,
+   "wall": 83.499
+  },
+  {
+   "t": 86.79,
+   "kind": "word",
+   "label": "on",
+   "conf": 1.0,
+   "model_us": 693,
+   "seq": 14,
+   "wall": 86.795
+  },
+  {
+   "t": 98.9,
+   "kind": "gesture",
+   "label": "circle",
+   "conf": 0.668,
+   "model_us": 641,
+   "seq": 15,
+   "wall": 98.897
+  },
+  {
+   "t": 105.3,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 1.0,
+   "model_us": 644,
+   "seq": 16,
+   "wall": 105.295
+  },
+  {
+   "t": 124.09,
+   "kind": "word",
+   "label": "off",
+   "conf": 0.999,
+   "model_us": 696,
+   "seq": 17,
+   "wall": 124.094
+  },
+  {
+   "t": 129.8,
+   "kind": "gesture",
+   "label": "circle",
+   "conf": 0.853,
+   "model_us": 645,
+   "seq": 18,
+   "wall": 129.796
+  },
+  {
+   "t": 132.3,
+   "kind": "gesture",
+   "label": "shake",
+   "conf": 1.0,
+   "model_us": 642,
+   "seq": 19,
+   "wall": 132.295
+  },
+  {
+   "t": 138.0,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 1.0,
+   "model_us": 647,
+   "seq": 20,
+   "wall": 137.996
+  },
+  {
+   "t": 149.79,
+   "kind": "word",
+   "label": "go",
+   "conf": 1.0,
+   "model_us": 694,
+   "seq": 21,
+   "wall": 149.798
+  },
+  {
+   "t": 156.6,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 0.999,
+   "model_us": 643,
+   "seq": 22,
+   "wall": 156.595
+  },
+  {
+   "t": 169.4,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 1.0,
+   "model_us": 642,
+   "seq": 23,
+   "wall": 169.395
+  },
+  {
+   "t": 183.2,
+   "kind": "gesture",
+   "label": "knock",
+   "conf": 1.0,
+   "model_us": 641,
+   "seq": 24,
+   "wall": 183.195
+  },
+  {
+   "t": 185.7,
+   "kind": "gesture",
+   "label": "circle",
+   "conf": 0.999,
+   "model_us": 652,
+   "seq": 25,
+   "wall": 185.697
+  },
+  {
+   "t": 194.1,
+   "kind": "gesture",
+   "label": "knock",
+   "conf": 0.924,
+   "model_us": 645,
+   "seq": 26,
+   "wall": 194.097
+  },
+  {
+   "t": 196.7,
+   "kind": "gesture",
+   "label": "circle",
+   "conf": 0.997,
+   "model_us": 644,
+   "seq": 27,
+   "wall": 196.699
+  },
+  {
+   "t": 206.4,
+   "kind": "gesture",
+   "label": "circle",
+   "conf": 0.466,
+   "model_us": 645,
+   "seq": 28,
+   "wall": 206.397
+  },
+  {
+   "t": 208.9,
+   "kind": "gesture",
+   "label": "knock",
+   "conf": 0.962,
+   "model_us": 643,
+   "seq": 29,
+   "wall": 208.898
+  },
+  {
+   "t": 214.39,
+   "kind": "word",
+   "label": "on",
+   "conf": 1.0,
+   "model_us": 696,
+   "seq": 30,
+   "wall": 214.397
+  },
+  {
+   "t": 222.0,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 1.0,
+   "model_us": 643,
+   "seq": 31,
+   "wall": 221.996
+  },
+  {
+   "t": 241.2,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 0.661,
+   "model_us": 644,
+   "seq": 32,
+   "wall": 241.194
+  },
+  {
+   "t": 244.4,
+   "kind": "gesture",
+   "label": "shake",
+   "conf": 1.0,
+   "model_us": 647,
+   "seq": 33,
+   "wall": 244.395
+  },
+  {
+   "t": 252.8,
+   "kind": "gesture",
+   "label": "knock",
+   "conf": 0.757,
+   "model_us": 639,
+   "seq": 34,
+   "wall": 252.797
+  },
+  {
+   "t": 255.79,
+   "kind": "word",
+   "label": "on",
+   "conf": 1.0,
+   "model_us": 692,
+   "seq": 35,
+   "wall": 255.796
+  },
+  {
+   "t": 266.49,
+   "kind": "word",
+   "label": "go",
+   "conf": 1.0,
+   "model_us": 697,
+   "seq": 36,
+   "wall": 266.494
+  },
+  {
+   "t": 273.9,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 1.0,
+   "model_us": 642,
+   "seq": 37,
+   "wall": 273.896
+  },
+  {
+   "t": 278.4,
+   "kind": "gesture",
+   "label": "shake",
+   "conf": 0.671,
+   "model_us": 645,
+   "seq": 38,
+   "wall": 278.395
+  },
+  {
+   "t": 288.0,
+   "kind": "gesture",
+   "label": "knock",
+   "conf": 1.0,
+   "model_us": 644,
+   "seq": 39,
+   "wall": 287.996
+  },
+  {
+   "t": 291.09,
+   "kind": "word",
+   "label": "on",
+   "conf": 1.0,
+   "model_us": 691,
+   "seq": 40,
+   "wall": 291.096
+  }
+ ],
+ "actions": [
+  {
+   "t": 2.5,
+   "action": "dnd",
+   "cause": "gesture:tilt",
+   "seq": 0,
+   "wall": 2.499
+  },
+  {
+   "t": 10.7,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 1,
+   "wall": 10.696
+  },
+  {
+   "t": 13.3,
+   "action": "message",
+   "cause": "gesture:circle",
+   "seq": 2,
+   "wall": 13.297
+  },
+  {
+   "t": 23.2,
+   "action": "visitor",
+   "cause": "gesture:knock",
+   "seq": 3,
+   "wall": 23.194
+  },
+  {
+   "t": 27.5,
+   "action": "urgent",
+   "cause": "gesture:shake",
+   "seq": 4,
+   "wall": 27.495
+  },
+  {
+   "t": 52.4,
+   "action": "visitor",
+   "cause": "gesture:knock",
+   "seq": 5,
+   "wall": 52.398
+  },
+  {
+   "t": 83.5,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 6,
+   "wall": 83.5
+  },
+  {
+   "t": 86.79,
+   "action": "message",
+   "cause": "word:on",
+   "seq": 7,
+   "wall": 86.795
+  },
+  {
+   "t": 105.3,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 8,
+   "wall": 105.295
+  },
+  {
+   "t": 138.0,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 9,
+   "wall": 137.996
+  },
+  {
+   "t": 156.6,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 10,
+   "wall": 156.595
+  },
+  {
+   "t": 169.4,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 11,
+   "wall": 169.395
+  },
+  {
+   "t": 183.2,
+   "action": "visitor",
+   "cause": "gesture:knock",
+   "seq": 12,
+   "wall": 183.195
+  },
+  {
+   "t": 185.7,
+   "action": "message",
+   "cause": "gesture:circle",
+   "seq": 13,
+   "wall": 185.697
+  },
+  {
+   "t": 194.1,
+   "action": "visitor",
+   "cause": "gesture:knock",
+   "seq": 14,
+   "wall": 194.097
+  },
+  {
+   "t": 196.7,
+   "action": "message",
+   "cause": "gesture:circle",
+   "seq": 15,
+   "wall": 196.699
+  },
+  {
+   "t": 208.9,
+   "action": "visitor",
+   "cause": "gesture:knock",
+   "seq": 16,
+   "wall": 208.899
+  },
+  {
+   "t": 214.39,
+   "action": "message",
+   "cause": "word:on",
+   "seq": 17,
+   "wall": 214.397
+  },
+  {
+   "t": 222.0,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 18,
+   "wall": 221.996
+  },
+  {
+   "t": 241.2,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 19,
+   "wall": 241.195
+  },
+  {
+   "t": 244.4,
+   "action": "urgent",
+   "cause": "gesture:shake",
+   "seq": 20,
+   "wall": 244.395
+  },
+  {
+   "t": 252.8,
+   "action": "visitor",
+   "cause": "gesture:knock",
+   "seq": 21,
+   "wall": 252.798
+  },
+  {
+   "t": 255.79,
+   "action": "message",
+   "cause": "word:on",
+   "seq": 22,
+   "wall": 255.796
+  },
+  {
+   "t": 273.9,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 23,
+   "wall": 273.897
+  },
+  {
+   "t": 278.4,
+   "action": "urgent",
+   "cause": "gesture:shake",
+   "seq": 24,
+   "wall": 278.395
+  },
+  {
+   "t": 288.0,
+   "action": "visitor",
+   "cause": "gesture:knock",
+   "seq": 25,
+   "wall": 287.996
+  },
+  {
+   "t": 291.09,
+   "action": "message",
+   "cause": "word:on",
+   "seq": 26,
+   "wall": 291.096
+  }
+ ],
+ "hub_replies": [
+  {
+   "reply": "Do Not Disturb is now ON: rings and messages are held, urgent alerts still notify you. Battery: about 27 days left.",
+   "reply_source": "template",
+   "days_left": 26.9,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": false,
+   "timings_ms": {
+    "battery": 26.6,
+    "reply": 0.0,
+    "total": 26.9
+   },
+   "round_trip_ms": 34.0,
+   "from_board_ms": 34.0,
+   "t": 2.5,
+   "action": "dnd"
+  },
+  {
+   "reply": "Someone is at the door (visitor #1 today). Battery: about 22 days left.",
+   "reply_source": "template",
+   "days_left": 22.1,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 6.5,
+    "reply": 0.0,
+    "total": 6.7
+   },
+   "round_trip_ms": 14.0,
+   "from_board_ms": 13.7,
+   "t": 10.7,
+   "action": "visitor"
+  },
+  {
+   "reply": "Visitor #1 requested attention, held quietly because Do Not Disturb is ON. Battery: about 22 days left.",
+   "reply_source": "template",
+   "days_left": 22.1,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": false,
+   "timings_ms": {
+    "battery": 11.0,
+    "reply": 0.0,
+    "total": 11.4
+   },
+   "round_trip_ms": 18.5,
+   "from_board_ms": 18.8,
+   "t": 13.3,
+   "action": "message"
+  },
+  {
+   "reply": "Someone is at the door (visitor #2 today). Battery: about 21 days left.",
+   "reply_source": "template",
+   "days_left": 21.4,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 27.7,
+    "reply": 0.0,
+    "total": 27.9
+   },
+   "round_trip_ms": 33.4,
+   "from_board_ms": 33.9,
+   "t": 23.2,
+   "action": "visitor"
+  },
+  {
+   "reply": "URGENT alert from visitor #2 at the door! Please respond immediately. Battery: about 21 days left.",
+   "reply_source": "template",
+   "days_left": 21.4,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 15.4,
+    "reply": 0.0,
+    "total": 15.5
+   },
+   "round_trip_ms": 19.6,
+   "from_board_ms": 19.7,
+   "t": 27.5,
+   "action": "urgent"
+  },
+  {
+   "reply": "Someone is at the door (visitor #3 today). Battery: about 23 days left.",
+   "reply_source": "template",
+   "days_left": 22.6,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 25.0,
+    "reply": 0.0,
+    "total": 25.4
+   },
+   "round_trip_ms": 34.3,
+   "from_board_ms": 34.7,
+   "t": 52.4,
+   "action": "visitor"
+  },
+  {
+   "reply": "Someone is at the door (visitor #4 today). Battery: about 23 days left.",
+   "reply_source": "template",
+   "days_left": 22.9,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 19.2,
+    "reply": 0.0,
+    "total": 19.4
+   },
+   "round_trip_ms": 39.0,
+   "from_board_ms": 38.7,
+   "t": 83.5,
+   "action": "visitor"
+  },
+  {
+   "reply": "Visitor #4 requested attention, held quietly because Do Not Disturb is ON. Battery: about 23 days left.",
+   "reply_source": "template",
+   "days_left": 22.9,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": false,
+   "timings_ms": {
+    "battery": 17.4,
+    "reply": 0.0,
+    "total": 17.5
+   },
+   "round_trip_ms": 20.3,
+   "from_board_ms": 20.1,
+   "t": 86.79,
+   "action": "message"
+  },
+  {
+   "reply": "Someone is at the door (visitor #5 today). Battery: about 21 days left.",
+   "reply_source": "template",
+   "days_left": 20.7,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 31.3,
+    "reply": 0.0,
+    "total": 31.4
+   },
+   "round_trip_ms": 36.4,
+   "from_board_ms": 37.1,
+   "t": 105.3,
+   "action": "visitor"
+  },
+  {
+   "reply": "Someone is at the door (visitor #6 today). Battery: about 18 days left.",
+   "reply_source": "template",
+   "days_left": 18.5,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 17.8,
+    "reply": 0.0,
+    "total": 17.9
+   },
+   "round_trip_ms": 39.0,
+   "from_board_ms": 39.5,
+   "t": 138.0,
+   "action": "visitor"
+  },
+  {
+   "reply": "Someone is at the door (visitor #7 today). Battery: about 17 days left.",
+   "reply_source": "template",
+   "days_left": 16.9,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 18.8,
+    "reply": 0.0,
+    "total": 18.9
+   },
+   "round_trip_ms": 40.5,
+   "from_board_ms": 40.8,
+   "t": 156.6,
+   "action": "visitor"
+  },
+  {
+   "reply": "Someone is at the door (visitor #8 today). Battery: about 16 days left.",
+   "reply_source": "template",
+   "days_left": 16.1,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 17.8,
+    "reply": 0.0,
+    "total": 18.0
+   },
+   "round_trip_ms": 42.6,
+   "from_board_ms": 43.1,
+   "t": 169.4,
+   "action": "visitor"
+  },
+  {
+   "reply": "Someone is at the door (visitor #9 today). Battery: about 15 days left.",
+   "reply_source": "template",
+   "days_left": 15.3,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 6.7,
+    "reply": 0.0,
+    "total": 6.9
+   },
+   "round_trip_ms": 13.6,
+   "from_board_ms": 14.2,
+   "t": 183.2,
+   "action": "visitor"
+  },
+  {
+   "reply": "Visitor #9 requested attention, held quietly because Do Not Disturb is ON. Battery: about 15 days left.",
+   "reply_source": "template",
+   "days_left": 15.3,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": false,
+   "timings_ms": {
+    "battery": 6.1,
+    "reply": 0.0,
+    "total": 6.3
+   },
+   "round_trip_ms": 10.8,
+   "from_board_ms": 10.8,
+   "t": 185.7,
+   "action": "message"
+  },
+  {
+   "reply": "Someone is at the door (visitor #10 today). Battery: about 15 days left.",
+   "reply_source": "template",
+   "days_left": 14.6,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 16.1,
+    "reply": 0.0,
+    "total": 16.3
+   },
+   "round_trip_ms": 45.7,
+   "from_board_ms": 46.1,
+   "t": 194.1,
+   "action": "visitor"
+  },
+  {
+   "reply": "Visitor #10 requested attention, held quietly because Do Not Disturb is ON. Battery: about 15 days left.",
+   "reply_source": "template",
+   "days_left": 14.6,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": false,
+   "timings_ms": {
+    "battery": 11.0,
+    "reply": 0.0,
+    "total": 11.2
+   },
+   "round_trip_ms": 19.3,
+   "from_board_ms": 20.0,
+   "t": 196.7,
+   "action": "message"
+  },
+  {
+   "reply": "Someone is at the door (visitor #11 today). Battery low: about 14 days left \u2014 please charge soon.",
+   "reply_source": "template",
+   "days_left": 13.9,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 17.2,
+    "reply": 0.0,
+    "total": 17.3
+   },
+   "round_trip_ms": 47.5,
+   "from_board_ms": 47.1,
+   "t": 208.9,
+   "action": "visitor"
+  },
+  {
+   "reply": "Visitor #11 requested attention, held quietly because Do Not Disturb is ON. Battery low: about 14 days left \u2014 please charge soon.",
+   "reply_source": "template",
+   "days_left": 13.9,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": false,
+   "timings_ms": {
+    "battery": 22.2,
+    "reply": 0.0,
+    "total": 22.5
+   },
+   "round_trip_ms": 33.1,
+   "from_board_ms": 33.3,
+   "t": 214.39,
+   "action": "message"
+  },
+  {
+   "reply": "Someone is at the door (visitor #12 today). Battery low: about 13 days left \u2014 please charge soon.",
+   "reply_source": "template",
+   "days_left": 13.4,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 7.3,
+    "reply": 0.0,
+    "total": 7.5
+   },
+   "round_trip_ms": 13.3,
+   "from_board_ms": 13.4,
+   "t": 222.0,
+   "action": "visitor"
+  },
+  {
+   "reply": "Someone is at the door (visitor #13 today). Battery low: about 13 days left \u2014 please charge soon.",
+   "reply_source": "template",
+   "days_left": 13.2,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 4.2,
+    "reply": 0.0,
+    "total": 4.3
+   },
+   "round_trip_ms": 8.4,
+   "from_board_ms": 8.0,
+   "t": 241.2,
+   "action": "visitor"
+  },
+  {
+   "reply": "URGENT alert from visitor #13 at the door! Please respond immediately. Battery low: about 13 days left \u2014 please charge soon.",
+   "reply_source": "template",
+   "days_left": 13.2,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 15.2,
+    "reply": 0.0,
+    "total": 15.4
+   },
+   "round_trip_ms": 19.7,
+   "from_board_ms": 19.7,
+   "t": 244.4,
+   "action": "urgent"
+  },
+  {
+   "reply": "Someone is at the door (visitor #14 today). Battery low: about 12 days left \u2014 please charge soon.",
+   "reply_source": "template",
+   "days_left": 12.4,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 5.8,
+    "reply": 0.0,
+    "total": 6.0
+   },
+   "round_trip_ms": 10.8,
+   "from_board_ms": 10.5,
+   "t": 252.8,
+   "action": "visitor"
+  },
+  {
+   "reply": "Visitor #14 requested attention, held quietly because Do Not Disturb is ON. Battery low: about 12 days left \u2014 please charge soon.",
+   "reply_source": "template",
+   "days_left": 12.4,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": false,
+   "timings_ms": {
+    "battery": 29.1,
+    "reply": 0.0,
+    "total": 29.2
+   },
+   "round_trip_ms": 33.0,
+   "from_board_ms": 33.0,
+   "t": 255.79,
+   "action": "message"
+  },
+  {
+   "reply": "Someone is at the door (visitor #15 today). Battery low: about 12 days left \u2014 please charge soon.",
+   "reply_source": "template",
+   "days_left": 11.5,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 16.4,
+    "reply": 0.0,
+    "total": 16.5
+   },
+   "round_trip_ms": 38.2,
+   "from_board_ms": 37.8,
+   "t": 273.9,
+   "action": "visitor"
+  },
+  {
+   "reply": "URGENT alert from visitor #15 at the door! Please respond immediately. Battery low: about 12 days left \u2014 please charge soon.",
+   "reply_source": "template",
+   "days_left": 11.5,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 29.0,
+    "reply": 0.0,
+    "total": 29.1
+   },
+   "round_trip_ms": 34.6,
+   "from_board_ms": 34.3,
+   "t": 278.4,
+   "action": "urgent"
+  },
+  {
+   "reply": "Someone is at the door (visitor #16 today). Battery low: about 11 days left \u2014 please charge soon.",
+   "reply_source": "template",
+   "days_left": 10.7,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": true,
+   "timings_ms": {
+    "battery": 33.2,
+    "reply": 0.0,
+    "total": 33.4
+   },
+   "round_trip_ms": 64.5,
+   "from_board_ms": 64.7,
+   "t": 288.0,
+   "action": "visitor"
+  },
+  {
+   "reply": "Visitor #16 requested attention, held quietly because Do Not Disturb is ON. Battery low: about 11 days left \u2014 please charge soon.",
+   "reply_source": "template",
+   "days_left": 10.7,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": true,
+   "notified": false,
+   "timings_ms": {
+    "battery": 9.4,
+    "reply": 0.0,
+    "total": 9.6
+   },
+   "round_trip_ms": 16.3,
+   "from_board_ms": 16.5,
+   "t": 291.09,
+   "action": "message"
+  }
+ ],
+ "summary": {
+  "why": "end",
+  "audio_samples": 4800000,
+  "imu_samples": 15000,
+  "frames_ok": 30001,
+  "bad_crc": 0,
+  "bad_len": 0,
+  "missing_frames": 0,
+  "feat_frames": 14999,
+  "feat_avg_us": 1759,
+  "feat_max_us": 1960,
+  "feat_total_us": 26391278,
+  "word_runs": 2991,
+  "word_avg_us": 693,
+  "word_max_us": 776,
+  "word_total_us": 2073361,
+  "gest_runs": 2981,
+  "gest_avg_us": 642,
+  "gest_max_us": 655,
+  "gest_total_us": 1915677,
+  "detect_total_us": 12194,
+  "detect_max_us": 7,
+  "send_total_us": 2120,
+  "busy_total_us": 65309621,
+  "events": 41,
+  "actions": 27,
+  "bytes_in": 10170013,
+  "bytes_out": 1647,
+  "wall_ms": 300011
+ },
+ "laptop": {
+  "bytes_sent": 10170000,
+  "wall_s": 300.0,
+  "late_max_s": 0.0,
+  "frames_dropped_from_board": 0,
+  "resyncs": 0
+ }
+}

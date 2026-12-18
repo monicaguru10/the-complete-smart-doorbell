@@ -1,0 +1,12 @@
+# Course Project: tested versions (Python 3.13). If a pin is not available for your system,
+# install the nearest version and say so in your report.
+numpy==2.5.3
+torch==2.15.0
+pyserial==3.5
+fastapi==0.162.2
+uvicorn==0.54.0
+requests==2.34.2
+matplotlib==3.11.2
+pydantic==2.13.5
+jupyter
+# Board side (Arduino IDE): esp32 by Espressif Systems 3.3.3 (ESP-NN is included in it).
